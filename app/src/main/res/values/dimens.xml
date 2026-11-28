@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- شبكة المسافات — 4dp base -->
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">12dp</dimen>
+    <dimen name="space_lg">16dp</dimen>
+    <dimen name="space_xl">24dp</dimen>
+    <dimen name="space_2xl">32dp</dimen>
+    <dimen name="space_3xl">48dp</dimen>
+
+    <!-- الزوايا -->
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_md">16dp</dimen>
+    <dimen name="radius_lg">20dp</dimen>
+    <dimen name="radius_xl">28dp</dimen>
+
+    <!-- الارتفاع -->
+    <dimen name="elev_card">2dp</dimen>
+    <dimen name="elev_raised">6dp</dimen>
+    <dimen name="elev_float">12dp</dimen>
+
+    <!-- عناصر -->
+    <dimen name="btn_height">54dp</dimen>
+    <dimen name="input_height">56dp</dimen>
+    <dimen name="icon_bubble">40dp</dimen>
+    <dimen name="avatar_lg">64dp</dimen>
+    <dimen name="fab_bottom_gap">88dp</dimen>
+
+</resources>

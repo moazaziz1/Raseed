@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="8dp">
+
+    <TextView
+        android:id="@+id/text_rank"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:background="@drawable/bg_icon_circle_light"
+        android:gravity="center"
+        android:textColor="@color/violet_deep"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        tools:text="1" />
+
+    <TextView
+        android:id="@+id/text_debtor_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        tools:text="أحمد محمد" />
+
+    <TextView
+        android:id="@+id/text_debtor_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_debt"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        tools:text="850.00" />
+
+</LinearLayout>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <application
+        android:name=".BalanceXApp"
+        android:allowBackup="false"
+        android:icon="@drawable/logo_raseed"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo_raseed"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BalanceX"
+        tools:targetApi="34">
+
+        <activity
+            android:name=".ui.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.BalanceX.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity>
+
+        <activity
+            android:name=".ui.OnboardingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BalanceX.NoActionBar" />
+
+        <activity
+            android:name=".ui.settings.PinLockActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BalanceX.NoActionBar" />
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BalanceX.NoActionBar" />
+
+        <activity
+            android:name=".ui.customers.CustomerProfileActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.MainActivity" />
+
+        <activity
+            android:name=".ui.customers.AddCustomerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BalanceX.NoActionBar" />
+
+        <activity
+            android:name=".ui.sales.AddSaleActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BalanceX.NoActionBar"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.transaction.AddTransactionActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.transaction.TransactionDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.search.SearchActivity"
+            android:exported="false"
+            android:windowSoftInputMode="stateVisible" />
+
+        <activity
+            android:name=".ui.invoice.InvoiceActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.invoice.CustomerStatementActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BalanceX.NoActionBar" />
+
+        <activity
+            android:name=".ui.invoice.QrScanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.settings.BackupRestoreActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.settings.HelpActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BalanceX.NoActionBar" />
+
+        <activity
+            android:name=".ui.items.ItemListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.expenses.ExpenseListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BalanceX.NoActionBar" />
+
+        <activity
+            android:name=".ui.reports.ItemsReportActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BalanceX.NoActionBar" />
+        <activity
+            android:name=".ui.ai.AiAssistantActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BalanceX.NoActionBar" />
+
+        <receiver
+            android:name=".utils.NotificationReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

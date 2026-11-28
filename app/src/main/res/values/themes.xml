@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.BalanceX"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_night</item>
+        <item name="colorPrimaryVariant">@color/brand_night</item>
+        <item name="colorOnPrimary">@color/brand_gold</item>
+        <item name="colorSecondary">@color/brand_gold</item>
+        <item name="colorOnSecondary">@color/brand_night</item>
+        <item name="colorAccent">@color/brand_gold</item>
+        <item name="colorControlActivated">@color/brand_night</item>
+        <item name="colorControlHighlight">@color/brand_gold_glow</item>
+        <item name="android:statusBarColor">@color/brand_night</item>
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="textInputStyle">@style/BalanceX.TextInput</item>
+        <item name="materialAlertDialogTheme">@style/BalanceX.Dialog</item>
+        <item name="alertDialogTheme">@style/BalanceX.Dialog</item>
+        <item name="bottomSheetDialogTheme">
+            @style/BalanceX.BottomSheetDialog
+        </item>
+    </style>
+
+    <style name="Theme.BalanceX.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.BalanceX.AppBarOverlay"
+        parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.BalanceX.PopupOverlay"
+        parent="ThemeOverlay.AppCompat.Light" />
+
+    <!-- ═══ الحقول ═══ -->
+    <style name="BalanceX.TextInput"
+        parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/input_stroke_color</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">@dimen/radius_md</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_md</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_md</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_md</item>
+        <item name="hintTextColor">@color/brand_night</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+    </style>
+
+    <!-- ═══ بطاقة ═══ -->
+    <style name="BalanceX.Card"
+        parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">@dimen/radius_lg</item>
+        <item name="cardElevation">@dimen/elev_card</item>
+        <item name="cardBackgroundColor">@color/surface</item>
+    </style>
+
+    <!-- ═══ زر كبير ═══ -->
+    <style name="BalanceX.Button.Large"
+        parent="Widget.MaterialComponents.Button">
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- ═══ أزرار PIN ═══ -->
+    <style name="PinKeyButton"
+        parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:layout_width">70dp</item>
+        <item name="android:layout_height">70dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_on_dark</item>
+        <item name="android:background">@drawable/bg_pin_key</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="rippleColor">@color/brand_gold_glow</item>
+    </style>
+
+    <!-- ═══ عنوان قسم الإعدادات ═══ -->
+    <style name="SettingsSectionTitle" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">20dp</item>
+        <item name="android:layout_marginTop">20dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_hint</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+</resources>

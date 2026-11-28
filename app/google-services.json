@@ -1,0 +1,57 @@
+{
+  "project_info": {
+    "project_number": "565069896859",
+    "project_id": "balancex-6ba46",
+    "storage_bucket": "balancex-6ba46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:565069896859:android:4bd4e1f12a682d75983a3e",
+        "android_client_info": {
+          "package_name": "com.example.balancex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "565069896859-kfev5tga36b3igbn70hcjraf9pn25hst.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.balancex",
+            "certificate_hash": "b548f949f3f3a8a234250605ac9e53d72128ce4d"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4s-sfTie9YCsDZ_DnuxrEb0hHQHWQ3OM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:565069896859:android:6bd806c5c697a92d983a3e",
+        "android_client_info": {
+          "package_name": "com.moazaziz.raseed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4s-sfTie9YCsDZ_DnuxrEb0hHQHWQ3OM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

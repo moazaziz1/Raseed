@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0EEF7"
+    android:orientation="vertical">
+
+    <!-- ══ الهيدر ══ -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/violet_deep"
+        android:orientation="vertical"
+        android:paddingBottom="16dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@android:color/transparent"
+            android:title="تقرير الأصناف"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:navigationIconTint="@color/white"
+            app:titleTextColor="@color/white" />
+
+    </LinearLayout>
+
+    <!-- فلتر الفترة -->
+    <com.google.android.material.button.MaterialButtonToggleGroup
+        android:id="@+id/toggle_period"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        app:selectionRequired="true"
+        app:singleSelection="true">
+
+        <Button
+            android:id="@+id/btn_period_today"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="اليوم"
+            android:textSize="12sp"
+            android:textColor="@color/violet_deep"
+            app:strokeColor="@color/violet_accent" />
+
+        <Button
+            android:id="@+id/btn_period_week"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="الأسبوع"
+            android:textSize="12sp"
+            android:textColor="@color/violet_deep"
+            app:strokeColor="@color/violet_accent" />
+
+        <Button
+            android:id="@+id/btn_period_month"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="الشهر"
+            android:textSize="12sp"
+            android:textColor="@color/violet_deep"
+            app:strokeColor="@color/violet_accent" />
+
+        <Button
+            android:id="@+id/btn_period_all"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="الكل"
+            android:textSize="12sp"
+            android:textColor="@color/violet_deep"
+            app:strokeColor="@color/violet_accent" />
+
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+
+    <!-- فلتر النوع -->
+    <com.google.android.material.button.MaterialButtonToggleGroup
+        android:id="@+id/toggle_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="16dp"
+        app:selectionRequired="true"
+        app:singleSelection="true">
+
+        <Button
+            android:id="@+id/btn_type_all"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="الكل"
+            android:textSize="12sp"
+            android:textColor="@color/violet_deep"
+            app:strokeColor="@color/violet_deep" />
+
+        <Button
+            android:id="@+id/btn_type_debt"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="دين"
+            android:textSize="12sp"
+            android:textColor="#FF5470"
+            app:strokeColor="#FF5470" />
+
+        <Button
+            android:id="@+id/btn_type_payment"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="دفعة"
+            android:textSize="12sp"
+            android:textColor="#00D9A3"
+            app:strokeColor="#00D9A3" />
+
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+
+    <!-- بطاقة الإجمالي -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="16dp"
+        app:cardBackgroundColor="@color/violet_deep"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="إجمالي جميع الأصناف"
+                android:textColor="@color/violet_silver"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/text_grand_total"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/violet_light"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:text="4,250.00" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_items"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingHorizontal="16dp" />
+
+    <TextView
+        android:id="@+id/text_empty_state"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="32dp"
+        android:text="لا توجد معاملات بهذه الفترة"
+        android:textColor="#888899"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+</LinearLayout>

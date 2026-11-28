@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- الحافة المضيئة -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#B8A6E8" />
+        </shape>
+    </item>
+
+    <!-- الجسم الداخلي بتدرّج عميق -->
+    <item
+        android:top="3dp"
+        android:bottom="3dp"
+        android:left="3dp"
+        android:right="3dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="90dp"
+                android:centerX="0.35"
+                android:centerY="0.28"
+                android:centerColor="#B48CF0"
+                android:startColor="#8B5FE8"
+                android:endColor="#2D1B4E" />
+        </shape>
+    </item>
+
+</layer-list>

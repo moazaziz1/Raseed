@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- خط توهج علوي رفيع -->
+    <item android:top="0dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="0"
+                android:startColor="@color/violet_light"
+                android:centerColor="@color/violet_accent"
+                android:endColor="@color/violet_light" />
+            <corners
+                android:topLeftRadius="22dp"
+                android:topRightRadius="22dp" />
+            <size android:height="2dp" />
+        </shape>
+    </item>
+
+    <!-- الجسم الرئيسي بتدرّج بنفسجي عميق -->
+    <item android:top="2dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="90"
+                android:startColor="@color/violet_deep"
+                android:endColor="@color/violet_deeper" />
+            <corners
+                android:topLeftRadius="22dp"
+                android:topRightRadius="22dp" />
+        </shape>
+    </item>
+
+</layer-list>
