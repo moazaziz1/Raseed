@@ -15,6 +15,7 @@ import com.moazaziz.raseed.data.model.TransactionType;
 import com.moazaziz.raseed.data.model.TransactionWithCustomerName;
 import com.moazaziz.raseed.utils.CurrencyFormatter;
 import com.moazaziz.raseed.utils.DateUtils;
+import java.util.Objects;
 
 public class TransactionWithNameAdapter
         extends ListAdapter<TransactionWithCustomerName,
@@ -36,7 +37,7 @@ public class TransactionWithNameAdapter
                 public boolean areContentsTheSame(@NonNull TransactionWithCustomerName o,
                                                   @NonNull TransactionWithCustomerName n) {
                     return o.getAmount() == n.getAmount()
-                            && o.getType() == n.getType();
+                            && Objects.equals(o.getType(), n.getType());
                 }
             };
 

@@ -1,12 +1,15 @@
 package com.moazaziz.raseed.utils;
 
+import android.Manifest;
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
 import android.content.Context;
+import android.content.pm.PackageManager;
 import android.os.Build;
 
 import androidx.core.app.NotificationCompat;
 import androidx.core.app.NotificationManagerCompat;
+import androidx.core.content.ContextCompat;
 
 public class NotificationHelper {
 
@@ -147,6 +150,15 @@ public class NotificationHelper {
     private static void showNotification(Context context, String channelId,
                                          int notificationId, String title,
                                          String message) {
+        // Android 13+ (API 33): POST_NOTIFICATIONS is a runtime permission.
+        // On older versions, ContextCompat reports whether notifications are enabled.
+        // If the user has not granted it, skip silently instead of failing.
+        if (ContextCompat.checkSelfPermission(context,
+                Manifest.permission.POST_NOTIFICATIONS)
+                != PackageManager.PERMISSION_GRANTED) {
+            return;
+        }
+
         NotificationCompat.Builder builder = new NotificationCompat.Builder(
                 context, channelId)
                 .setSmallIcon(android.R.drawable.ic_dialog_info)

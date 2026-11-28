@@ -15,6 +15,7 @@ import com.moazaziz.raseed.data.model.Transaction;
 import com.moazaziz.raseed.data.model.TransactionType;
 import com.moazaziz.raseed.utils.CurrencyFormatter;
 import com.moazaziz.raseed.utils.DateUtils;
+import java.util.Objects;
 
 public class TransactionAdapter
         extends ListAdapter<Transaction, TransactionAdapter.TransactionViewHolder> {
@@ -42,7 +43,7 @@ public class TransactionAdapter
                 public boolean areContentsTheSame(@NonNull Transaction oldItem,
                                                   @NonNull Transaction newItem) {
                     return oldItem.getAmount() == newItem.getAmount()
-                            && oldItem.getType() == newItem.getType()
+                            && Objects.equals(oldItem.getType(), newItem.getType())
                             && oldItem.getDate() == newItem.getDate()
                             && oldItem.isPaid() == newItem.isPaid();
                 }
